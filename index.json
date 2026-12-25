@@ -82,8 +82,8 @@
    "uf": "MG",
    "file": "mg.clim",
    "date": 20261225,
-   "size": 3645741,
-   "sha256": "8ced9a756c6d3bed9c5961931ba1f7e96ef06b3b952c7547360385358b24b366",
+   "size": 3645589,
+   "sha256": "d2e2f5c43ccffb738e29a64c27a1bd87ec8c2a9c5b4fa81947599e1b76172ba2",
    "bbox": [
     -23.0,
     -51.1,
@@ -134,8 +134,8 @@
    "uf": "RJ",
    "file": "rj.clim",
    "date": 20261225,
-   "size": 1013580,
-   "sha256": "a79a84797cd2fdcea1fe5d7e6622d366c83cce5411d756377f6dab909d573732",
+   "size": 1013599,
+   "sha256": "21a038a3c95d4c2e05ea91ac19bce4ef42682e1617481f40c59f2ea6aff58b7a",
    "bbox": [
     -23.4,
     -44.9,
@@ -173,8 +173,8 @@
    "uf": "SP",
    "file": "sp.clim",
    "date": 20261225,
-   "size": 4701941,
-   "sha256": "e968415d6f91c5f7eeabeb4239f22674f7b11e6261bc07da039726e3b6e3a6ff",
+   "size": 4702553,
+   "sha256": "17ffd78f376d34e11cddee0638fb011c69545ae6d1436a6f759dea9f5d10a690",
    "bbox": [
     -25.4,
     -53.2,
