@@ -26,7 +26,7 @@ jobs:
           python-version: "3.12"
       - run: pip install osmium==4.4.0
       - name: baixar o extrato
-        run: curl -fsSL --retry 3 -o extrato.osm.pbf "https://download.geofabrik.de/south-america/brazil/${{ matrix.regiao }}-latest.osm.pbf"
+        run: curl -fsSL --retry 6 --retry-all-errors --retry-delay 30 -o extrato.osm.pbf "https://download.geofabrik.de/south-america/brazil/${{ matrix.regiao }}-latest.osm.pbf"
       - run: python todos.py . "${{ matrix.regiao }}=extrato.osm.pbf"
       - name: publicar
         run: |
