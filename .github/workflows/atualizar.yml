@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "17 6 3 * *" # dia 3 de cada mês
   workflow_dispatch:
+  push:
+    paths: [.github/workflows/atualizar.yml, gerar.py, todos.py]
 permissions:
   contents: write
 jobs:
