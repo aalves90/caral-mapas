@@ -1,0 +1,37 @@
+# Vai em .github/workflows/ do repositório público dos arquivos, ao lado de gerar.py e todos.py.
+name: atualizar limites
+on:
+  schedule:
+    - cron: "17 6 3 * *" # dia 3 de cada mês
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  gerar:
+    strategy:
+      max-parallel: 1 # cada região grava no mesmo index.json
+      matrix:
+        regiao: [norte, nordeste, centro-oeste, sudeste, sul]
+      fail-fast: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install osmium==4.4.0
+      - name: baixar o extrato
+        run: curl -fsSL --retry 3 -o extrato.osm.pbf "https://download.geofabrik.de/south-america/brazil/${{ matrix.regiao }}-latest.osm.pbf"
+      - run: python todos.py . "${{ matrix.regiao }}=extrato.osm.pbf"
+      - name: publicar
+        run: |
+          rm extrato.osm.pbf
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git pull --ff-only
+          git add ./*.clim index.json
+          git diff --cached --quiet || git commit -m "Limites: ${{ matrix.regiao }}"
+          git push
