@@ -94,9 +94,9 @@
   {
    "uf": "ES",
    "file": "es.clim",
-   "date": 20261225,
-   "size": 1255243,
-   "sha256": "c245476d1359af96975ff5fc0c0636533433288c6285542520a115fa224a2892",
+   "date": 20261227,
+   "size": 1255218,
+   "sha256": "3c32ba2b93cad5457555231f6feff088d9e3ba0cdeaf2b80465a3c090c2aa9e2",
    "bbox": [
     -21.4,
     -41.9,
@@ -133,9 +133,9 @@
   {
    "uf": "MG",
    "file": "mg.clim",
-   "date": 20261225,
-   "size": 3645589,
-   "sha256": "d2e2f5c43ccffb738e29a64c27a1bd87ec8c2a9c5b4fa81947599e1b76172ba2",
+   "date": 20261227,
+   "size": 3645867,
+   "sha256": "ee866acdf82b6ecd7fe0ddc9a1a2b5564f0d15441b3fce655b9cd31cbd6415a9",
    "bbox": [
     -23.0,
     -51.1,
@@ -237,9 +237,9 @@
   {
    "uf": "RJ",
    "file": "rj.clim",
-   "date": 20261225,
-   "size": 1013599,
-   "sha256": "21a038a3c95d4c2e05ea91ac19bce4ef42682e1617481f40c59f2ea6aff58b7a",
+   "date": 20261227,
+   "size": 1013615,
+   "sha256": "29fb9b14e700a5b4985266c27af0071d8d0bdf873c2e5218f61ca683dd8b2177",
    "bbox": [
     -23.4,
     -44.9,
@@ -328,9 +328,9 @@
   {
    "uf": "SP",
    "file": "sp.clim",
-   "date": 20261225,
-   "size": 4702553,
-   "sha256": "17ffd78f376d34e11cddee0638fb011c69545ae6d1436a6f759dea9f5d10a690",
+   "date": 20261227,
+   "size": 4702771,
+   "sha256": "29e818b653934ff6c6abccef8c9686df7d0826758ddca0b56836c976d6a270af",
    "bbox": [
     -25.4,
     -53.2,
