@@ -27,8 +27,11 @@ jobs:
       - run: pip install osmium==4.4.0
       - name: baixar o extrato
         run: curl -fsSL --retry 6 --retry-all-errors --retry-delay 30 -o extrato.osm.pbf "https://download.geofabrik.de/south-america/brazil/${{ matrix.regiao }}-latest.osm.pbf"
-      - run: python todos.py . "${{ matrix.regiao }}=extrato.osm.pbf"
+      - id: gerar
+        run: python todos.py . "${{ matrix.regiao }}=extrato.osm.pbf"
+      # Um estado com problema faz o passo acima falhar; os que deram certo são publicados assim mesmo.
       - name: publicar
+        if: ${{ !cancelled() && steps.gerar.outcome != 'skipped' }}
         run: |
           rm extrato.osm.pbf
           git config user.name "github-actions"
