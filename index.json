@@ -81,9 +81,9 @@
   {
    "uf": "DF",
    "file": "df.clim",
-   "date": 20261225,
-   "size": 254799,
-   "sha256": "9f4738a2082bf8633c4dbaa6deb4e9be749dee4d3869a93d665f8c50e538cb6a",
+   "date": 20261227,
+   "size": 254804,
+   "sha256": "ac8887e42a6a316a1871c9fad9664494776e35432d60d26d61209e016f1262d2",
    "bbox": [
     -16.1,
     -48.3,
@@ -107,9 +107,9 @@
   {
    "uf": "GO",
    "file": "go.clim",
-   "date": 20261225,
-   "size": 799674,
-   "sha256": "f7e19c43dc5442f9041937e0e1d34f9af6b61a34a29330fde5edbcb9e48e62c8",
+   "date": 20261227,
+   "size": 799564,
+   "sha256": "fd14042401905ca82ecae5ecac4365911bac04b7eee9b72e903ed3242313ae1e",
    "bbox": [
     -19.5,
     -53.3,
@@ -146,9 +146,9 @@
   {
    "uf": "MS",
    "file": "ms.clim",
-   "date": 20261225,
+   "date": 20261227,
    "size": 490870,
-   "sha256": "cf8fb784f6c5c923f33bd62c10523598cbbb0d7504359efa9d244762249668a7",
+   "sha256": "236a8d85df95bc05ffa5b580863e923e336eda8a418260cd860d8c97a00c53c5",
    "bbox": [
     -24.1,
     -58.2,
@@ -159,9 +159,9 @@
   {
    "uf": "MT",
    "file": "mt.clim",
-   "date": 20261225,
+   "date": 20261227,
    "size": 1027809,
-   "sha256": "f6cbbee1c62d215dc5fc38ed468ab41ec616a80680be50a30651b34ee7d522b3",
+   "sha256": "b2cc50b3d31bc14314342d87f3ded09740d5800cd5989d0cd2376956e2b73449",
    "bbox": [
     -18.1,
     -61.7,
