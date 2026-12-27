@@ -3,9 +3,9 @@
   {
    "uf": "AC",
    "file": "ac.clim",
-   "date": 20261225,
+   "date": 20261227,
    "size": 86840,
-   "sha256": "02bcc48bdcaf48172d52e63d9dd0710436e3e833d926e35972cbbe34650b6b3d",
+   "sha256": "aaba3fccd830faa4d2b53bec0e734dea9b539533288bd25fa37ad42ac5331aad",
    "bbox": [
     -11.2,
     -74.0,
@@ -29,9 +29,9 @@
   {
    "uf": "AM",
    "file": "am.clim",
-   "date": 20261225,
+   "date": 20261227,
    "size": 174341,
-   "sha256": "d932549d6a481b519e48339c6ebdb301f771c75da0218bf9d117f467cb601a4c",
+   "sha256": "2205f3e14c0cad54f07cac530879c616d93907abbea50c10478120bf2a37665b",
    "bbox": [
     -9.9,
     -73.9,
@@ -42,9 +42,9 @@
   {
    "uf": "AP",
    "file": "ap.clim",
-   "date": 20261225,
+   "date": 20261227,
    "size": 6378,
-   "sha256": "52972fe4acadbc462d8c083197bdc530c579263b291b8bc5b6356a4bc85bb34c",
+   "sha256": "1a4e1162e000f1ef55c28b51197ff1e865b23cd5c4304f227572e02f1bfa3c1f",
    "bbox": [
     -1.3,
     -54.9,
@@ -172,9 +172,9 @@
   {
    "uf": "PA",
    "file": "pa.clim",
-   "date": 20261225,
+   "date": 20261227,
    "size": 620238,
-   "sha256": "154999642e6c9bef297bbc0448753ee0c258ae7763943b01f9d4c02b9a4523aa",
+   "sha256": "fea6784c0fc4bd21ee437569288eb624ed7d4ccdbdf352731836440f4925448f",
    "bbox": [
     -9.9,
     -58.9,
@@ -263,9 +263,9 @@
   {
    "uf": "RO",
    "file": "ro.clim",
-   "date": 20261225,
+   "date": 20261227,
    "size": 273048,
-   "sha256": "6db368ba5d000c224388ee0de42c4c93ff83f4b59b52e55268e1ebf714c28690",
+   "sha256": "fb144d276d336b29f742083be9e415fc09823cde478db541b8eb1173f81a4b8a",
    "bbox": [
     -13.7,
     -66.9,
@@ -276,9 +276,9 @@
   {
    "uf": "RR",
    "file": "rr.clim",
-   "date": 20261225,
+   "date": 20261227,
    "size": 83174,
-   "sha256": "899f99c4e61df55da4aa667235495d041755a2c6ca8655355104cde4afbfcd45",
+   "sha256": "d613d95e8d0ef269e595dd48f84d4bfea061e1ff9514bc257a34a40c3cdeb302",
    "bbox": [
     -1.6,
     -64.9,
@@ -341,9 +341,9 @@
   {
    "uf": "TO",
    "file": "to.clim",
-   "date": 20261225,
+   "date": 20261227,
    "size": 437249,
-   "sha256": "18abafd4810a37cb727fcbe482c41d107ff9389614223d62cfff68f54eac0c11",
+   "sha256": "aa0051d612e884bbf88c564540719b1a7d82c315164249492006b49febeda325",
    "bbox": [
     -13.5,
     -50.8,
